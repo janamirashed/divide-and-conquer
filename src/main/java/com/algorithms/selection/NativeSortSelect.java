@@ -1,11 +1,13 @@
 package com.algorithms.selection;
 
+import java.util.Arrays;
+
 // naive select using native sort
 public class NativeSortSelect implements SelectionAlgorithm {
 
     @Override
     public int select(int[] array, int k) {
-        // todo: implement sorting approach
-        throw new UnsupportedOperationException("not implemented yet");
+        Arrays.sort(array);
+        return array[k];
     }
 }
