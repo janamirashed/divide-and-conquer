@@ -40,4 +40,30 @@ public class MinPerimeterTriangleTest {
         double result = solver.findMinimumPerimeter(points);
         assertEquals(3.414, result, 1e-3);
     }
+
+    @Test
+    @Disabled("enable after implementing")
+    void testSampleCase3() {
+        // 3 collinear points: only one triple, perimeter = 2 * 3 = 6.000
+        List<Point> points = List.of(
+            new Point(0, 0),
+            new Point(1, 0),
+            new Point(3, 0)
+        );
+        double result = solver.findMinimumPerimeter(points);
+        assertEquals(6.000, result, 1e-3);
+    }
+
+    @Test
+    @Disabled("enable after implementing")
+    void testSampleCase4() {
+        // 6-8-10 right triangle: perimeter = 24.000
+        List<Point> points = List.of(
+            new Point(0, 0),
+            new Point(6, 0),
+            new Point(0, 8)
+        );
+        double result = solver.findMinimumPerimeter(points);
+        assertEquals(24.000, result, 1e-3);
+    }
 }
