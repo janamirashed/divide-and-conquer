@@ -1,6 +1,5 @@
 package com.algorithms.geometry;
 
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 import java.util.List;
@@ -12,7 +11,6 @@ public class MinPerimeterTriangleTest {
     private final MinPerimeterTriangle solver = new MinPerimeterTriangle();
 
     @Test
-    @Disabled("enable after implementing")
     void testSampleCase1() {
         // collinear points: expected 4.000
         List<Point> points = List.of(
@@ -26,7 +24,6 @@ public class MinPerimeterTriangleTest {
     }
 
     @Test
-    @Disabled("enable after implementing")
     void testSampleCase2() {
         // expected ~ 3.414
         List<Point> points = List.of(
@@ -42,7 +39,6 @@ public class MinPerimeterTriangleTest {
     }
 
     @Test
-    @Disabled("enable after implementing")
     void testSampleCase3() {
         // 3 collinear points: only one triple, perimeter = 2 * 3 = 6.000
         List<Point> points = List.of(
@@ -55,7 +51,6 @@ public class MinPerimeterTriangleTest {
     }
 
     @Test
-    @Disabled("enable after implementing")
     void testSampleCase4() {
         // 6-8-10 right triangle: perimeter = 24.000
         List<Point> points = List.of(
