@@ -8,8 +8,8 @@ import java.util.StringTokenizer;
 
 // fast io reader for large inputs
 public class FastScanner {
-    private final BufferedReader reader;
-    private StringTokenizer tokenizer;
+    private final BufferedReader reader; // reads chunks into internal memory buffer
+    private StringTokenizer tokenizer; // breaking line into tokens
 
     public FastScanner(InputStream stream) {
         this.reader = new BufferedReader(new InputStreamReader(stream));
