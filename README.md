@@ -2,11 +2,19 @@
 
 # Divide and Conquer Algorithms
 
-**Java implementations of randomized and deterministic selection algorithms and a divide-and-conquer minimum perimeter triangle solver — benchmarked across input sizes up to 10⁷ with Matplotlib plots.**
+**Java implementations of randomized and deterministic selection algorithms and a divide-and-conquer minimum perimeter triangle solver, benchmarked across input sizes up to 10⁷ with Matplotlib plots.**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+[![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://www.java.com/)
+[![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)](https://maven.apache.org/)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+
+<sub>
+<a href="#overview">Overview</a> &nbsp;·&nbsp;
+<a href="#algorithms">Algorithms</a> &nbsp;·&nbsp;
+<a href="#benchmark-results">Benchmarks</a> &nbsp;·&nbsp;
+<a href="#project-structure">Structure</a> &nbsp;·&nbsp;
+<a href="#running-locally">Run Locally</a>
+</sub>
 
 </div>
 
@@ -21,7 +29,7 @@
 ## Algorithms
 
 | Algorithm | Problem | Complexity |
-|-----------|---------|------------|
+| :--- | :--- | :--- |
 | Randomized Select | Selection (k-th smallest) | O(n) expected |
 | Deterministic Select (Median of Medians) | Selection (k-th smallest) | O(n) worst-case |
 | Native Sort Select | Selection (k-th smallest) | O(n log n) |
@@ -35,10 +43,10 @@
 
 ![Benchmark](analysis/benchmark.png)
 
-Randomized select is the fastest in practice despite only having an expected O(n) bound — the constant factor overhead of median-of-medians makes deterministic select ~3.7× slower at n = 10⁷. Native sort is ~9.4× slower than randomized at n = 10⁷, reflecting the O(n log n) vs O(n) gap.
+Randomized select is the fastest in practice despite only having an expected O(n) bound; the constant factor overhead of median-of-medians makes deterministic select ~3.7× slower at n = 10⁷. Native sort is ~9.4× slower than randomized at n = 10⁷, reflecting the O(n log n) vs O(n) gap.
 
 | Algorithm | n = 10⁶ | n = 10⁷ |
-|-----------|---------|---------|
+| :--- | ---: | ---: |
 | Randomized | 8.04 ms | 82.13 ms |
 | Deterministic | 31.35 ms | 302.17 ms |
 | NativeSort | 65.81 ms | 773.90 ms |
@@ -47,7 +55,10 @@ Randomized select is the fastest in practice despite only having an expected O(n
 
 ## Project Structure
 
-```
+<details>
+<summary><b>View directory tree</b></summary>
+
+```text
 divide-and-conquer/
 ├── src/
 │   ├── main/java/com/algorithms/
@@ -73,6 +84,8 @@ divide-and-conquer/
 │   └── sample_output.txt
 └── pom.xml
 ```
+
+</details>
 
 ---
 
@@ -106,6 +119,11 @@ java -cp target/divide-and-conquer-1.0.0.jar com.algorithms.geometry.GeometryRun
 
 ---
 
-## Author
-
-Jana Rashed — [GitHub](https://github.com/janamirashed) · [LinkedIn](https://www.linkedin.com/in/jana-rashed/) · [Portfolio](https://janamirashed.github.io/my-portfolio/)
+<div align="center">
+<sub>
+<strong>Jana Rashed</strong> &nbsp;·&nbsp;
+<a href="https://github.com/janamirashed">GitHub</a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/jana-rashed/">LinkedIn</a> &nbsp;·&nbsp;
+<a href="https://janamirashed.github.io/my-portfolio/">Portfolio</a>
+</sub>
+</div>
